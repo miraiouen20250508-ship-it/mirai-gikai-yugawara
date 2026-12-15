@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="幕山と湯けむりのマーク">
+  <path d="M4 40 L20 18 L28 28 L34 20 L44 40 Z" fill="#0f5e5c"/>
+  <path d="M14 14 q3-4 0-8 M24 14 q3-4 0-8 M34 14 q3-4 0-8" stroke="#9a4a08" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="38" cy="38" r="5" fill="#d97706"/>
+</svg>
