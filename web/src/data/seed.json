@@ -1,6 +1,6 @@
 {
   "fiscalYearLabel": "令和8年",
-  "yearOverview": "令和8年は、3月定例会で令和8年度当初予算（一般会計117億2,000万円、前年度比+11.36%）と総合計画後期基本計画を可決し、4月臨時会で議長・副議長選挙と委員会選任を行いました。6月定例会では消防救急デジタル無線の更新工事や救急自動車の取得などを審議し、9月定例会では令和7年度決算7会計をすべて認定するとともに、特別市制度の法制化に反対する意見書2件を全会一致で可決しました。12月定例会（11月26日〜12月8日）は終了し、職員給与・議員報酬等の条例改正や補正予算など18件がすべて可決されています。\n否決・不認定・不採択は確認範囲ではありません。賛否が分かれたのは当初予算（賛成12・反対1）や決算認定など一部で、議員ごとの賛否は議会だより「議会ゆがわら」で公表されています。一般質問は延べ28人（3月5人・6月8人・9月7人・12月8人）で、代表質疑の掲載は公式資料で確認できなかったため一般質問のみを収録しています。12月定例会の一般質問は通告者・項目を確認できなかったため未収録です。",
+  "yearOverview": "令和8年は、3月定例会で令和8年度当初予算（一般会計117億2,000万円、前年度比+11.36%）と総合計画後期基本計画を可決し、4月臨時会で議長・副議長選挙と委員会選任を行いました。6月定例会では消防救急デジタル無線の更新工事や救急自動車の取得などを審議し、9月定例会では令和7年度決算7会計をすべて認定するとともに、特別市制度の法制化に反対する意見書2件を全会一致で可決しました。12月定例会（11月26日〜12月8日）は終了し、職員給与・議員報酬等の条例改正や補正予算など18件がすべて可決されています。\n否決・不認定・不採択は確認範囲ではありません。賛否が分かれたのは当初予算（賛成12・反対1）や決算認定など一部で、議員ごとの賛否は議会だより「議会ゆがわら」で公表されています。一般質問は延べ28人（3月5人・6月8人・9月7人・12月8人）で、代表質疑の掲載は公式資料で確認できなかったため一般質問のみを収録しています。12月定例会の一般質問は公式の質問一覧で通告者・項目を確認し収録しました（答弁要旨は未収録）。議員別賛否は議会だより次号待ちです。",
   "sessions": [
     {
       "id": "2026-03-regular1",
@@ -993,7 +993,7 @@
       "endDate": "2026-12-08",
       "status": "held",
       "overview": "職員・特別職・議員報酬等の条例改正、補正予算、議員提出議案1件。全18件可決。一般質問8人。",
-      "notes": "議案等18件（議案17件＋議員提出1件）。報告案件は公式一覧に掲載がなく、掲載分のみ収録。議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。一般質問は8人が登壇したが、公式の質問一覧PDF本文を確認できなかったため通告者・項目は未収録で、確認でき次第補います。",
+      "notes": "議案等18件（議案17件＋議員提出1件）。報告案件は公式一覧に掲載がなく、掲載分のみ収録。議員提出議案第1号は全員賛成で原案可決（議員提出議案ページ）。その他の議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより「議会ゆがわら」は140号が最新で、次号待ち）。一般質問は8人の通告者・項目を公式の質問一覧PDFで確認して収録（答弁要旨は未収録）。",
       "bills": [
         {
           "id": "2026-12-regular5-1",
@@ -1001,7 +1001,7 @@
           "title": "湯河原町職員の給与に関する条例等の一部改正について",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1010,7 +1010,7 @@
           "title": "湯河原町常勤の特別職職員の給与に関する条例の一部改正について",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1019,7 +1019,7 @@
           "title": "湯河原町議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1028,7 +1028,7 @@
           "title": "湯河原町地域福祉センター条例の一部改正について",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1037,7 +1037,7 @@
           "title": "湯河原町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1046,7 +1046,7 @@
           "title": "湯河原町廃棄物の処理及び清掃に関する条例の一部改正について",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1055,7 +1055,7 @@
           "title": "湯河原町下水道条例の一部改正について",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1064,7 +1064,7 @@
           "title": "令和8年度湯河原町一般会計補正予算（第5号）",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1073,7 +1073,7 @@
           "title": "令和8年度湯河原町国民健康保険事業特別会計補正予算（第2号）",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1082,7 +1082,7 @@
           "title": "令和8年度湯河原町介護保険事業特別会計補正予算（第2号）",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1091,7 +1091,7 @@
           "title": "令和8年度湯河原町後期高齢者医療特別会計補正予算（第1号）",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1100,7 +1100,7 @@
           "title": "令和8年度湯河原町水道事業会計補正予算（第2号）",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1109,7 +1109,7 @@
           "title": "令和8年度湯河原町温泉事業会計補正予算（第3号）",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1118,7 +1118,7 @@
           "title": "令和8年度湯河原町下水道事業会計補正予算（第1号）",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1127,7 +1127,7 @@
           "title": "湯河原町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1136,7 +1136,7 @@
           "title": "湯河原町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1145,7 +1145,7 @@
           "title": "令和8年度湯河原町一般会計補正予算（第6号）",
           "result": "可決",
           "detailStatus": "pending",
-          "summary": "議員別賛否・賛否数は2026年12月15日時点で公式未公表（議会だより次号待ち）。",
+          "summary": "議員別賛否・賛否数は2026年12月22日時点で公式未公表（議会だより次号待ち）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
         },
         {
@@ -1154,12 +1154,61 @@
           "title": "湯河原町議会の個人情報の保護に関する条例の一部改正について",
           "result": "可決",
           "detailStatus": "pending",
-          "vote": "全会一致（議会だより「議会ゆがわら」審議結果表）",
+          "vote": "全員賛成（議員提出議案ページ）",
           "summary": "2026年12月8日議決、全員賛成で原案可決（議員提出議案ページ）。",
           "sourceUrl": "https://www.town.yugawara.kanagawa.jp/site/yugawara-gikai/1330.html"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "member": "熊谷照男",
+          "kind": "一般質問",
+          "topic": "個別避難計画の取組について／不登校の児童生徒への健康診断受診機会の確保について",
+          "sourceUrl": "https://www.town.yugawara.kanagawa.jp/uploaded/attachment/19144.pdf"
+        },
+        {
+          "member": "笠原進",
+          "kind": "一般質問",
+          "topic": "防災・災害対策の在り方について",
+          "sourceUrl": "https://www.town.yugawara.kanagawa.jp/uploaded/attachment/19144.pdf"
+        },
+        {
+          "member": "善本真人",
+          "kind": "一般質問",
+          "topic": "医療的ケア児支援法の改正を踏まえた切れ目のない地域支援体制の構築について",
+          "sourceUrl": "https://www.town.yugawara.kanagawa.jp/uploaded/attachment/19144.pdf"
+        },
+        {
+          "member": "石井温",
+          "kind": "一般質問",
+          "topic": "災害時協力井戸制度の運用と生活用水の確保について",
+          "sourceUrl": "https://www.town.yugawara.kanagawa.jp/uploaded/attachment/19144.pdf"
+        },
+        {
+          "member": "上田尚彦",
+          "kind": "一般質問",
+          "topic": "道路台帳閲覧制度について／クビアカツヤカミキリ対策について",
+          "sourceUrl": "https://www.town.yugawara.kanagawa.jp/uploaded/attachment/19144.pdf"
+        },
+        {
+          "member": "渡辺久子",
+          "kind": "一般質問",
+          "topic": "男女共同参画の推進について",
+          "sourceUrl": "https://www.town.yugawara.kanagawa.jp/uploaded/attachment/19144.pdf"
+        },
+        {
+          "member": "松井一寿",
+          "kind": "一般質問",
+          "topic": "ロケツーリズムの取組について",
+          "sourceUrl": "https://www.town.yugawara.kanagawa.jp/uploaded/attachment/19144.pdf"
+        },
+        {
+          "member": "早乙女智子",
+          "kind": "一般質問",
+          "topic": "働く世代の町政への関わり方の工夫について／地域自給圏の推進について／外国籍児童生徒の日本語指導について",
+          "sourceUrl": "https://www.town.yugawara.kanagawa.jp/uploaded/attachment/19144.pdf"
+        }
+      ],
       "sourceUrls": [
         "https://www.town.yugawara.kanagawa.jp/soshiki/9/28613.html"
       ]
@@ -1168,10 +1217,15 @@
       "id": "2027-03-regular1",
       "name": "令和9年第1回定例会（3月定例会・開催予定）",
       "type": "定例会",
+      "startDate": "2027-02-25",
+      "endDate": "2027-03-19",
       "status": "upcoming",
-      "overview": "開催予定としてのみ触れ、資料は入れていません。",
+      "overview": "令和9年2月25日から3月19日までの23日間の予定です（公式の会議日程ページ）。陳情等の締切は令和9年2月4日午後5時、取扱いは同年2月17日開催予定の議会運営委員会で決定されます。開催予定としてのみ触れ、議案等の資料は入れていません。",
       "bills": [],
-      "questions": []
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.yugawara.kanagawa.jp/site/yugawara-gikai/1402.html"
+      ]
     }
   ],
   "members": [
