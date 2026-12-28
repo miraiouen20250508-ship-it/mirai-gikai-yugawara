@@ -37,6 +37,7 @@
   （`detailStatus: "pending"` の議案から整備する）。
 - フッターの最終更新日・次回更新予定日（1週間後）を合わせて更新する
   （`web/src/config/site.ts`）。
+- 公開時は `.github/workflows/ci.yml`（ローカルの正しい版）とこの `AGENTS.md` も公開ファイルに同梱してdevelopへコミットする。GitHub側の本家由来ci.ymlはpnpmバージョン競合でCIが即失敗し失敗メールが来るため（2026-12-28確認、あきさん承認済み）。置き換え済みなら通常どおりでよい。
 
 ## 開発コマンド
 
