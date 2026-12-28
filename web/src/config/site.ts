@@ -20,8 +20,8 @@ export const OFFICIAL_COUNCIL_URL =
   "https://www.town.yugawara.kanagawa.jp/site/yugawara-gikai/";
 
 /** 最終更新日と次回更新予定日（毎週の確認に合わせる） */
-export const LAST_UPDATED = "2026年12月27日";
-export const NEXT_UPDATE = "2026年12月29日";
+export const LAST_UPDATED = "2026年12月28日";
+export const NEXT_UPDATE = "2027年1月4日";
 
 export const DISCLAIMER =
   "これは政党チームみらいが運営しているものではありません。個人が非公式に運営するサイトです。";
